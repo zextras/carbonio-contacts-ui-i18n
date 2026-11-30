@@ -235,7 +235,14 @@
         "find_shares": "TROUVER LES PARTAGES",
         "filter_mode": "Mode du filtre",
         "distribution_list_app_name": "Listes de distribution",
-        "invalid_query": "Les caractères spéciaux comme :, \", -, !, etc., seront ignorés par la recherche. Cela peut même générer des résultats erronés pour :"
+        "invalid_query": "Les caractères spéciaux comme :, \", -, !, etc., seront ignorés par la recherche. Cela peut même générer des résultats erronés pour :",
+        "choose": "Choisir",
+        "choose_representative_name": "Choisissez un nom représentatif",
+        "choose_address_book_color_caption": "Choisissez une couleur pour reconnaître plus facilement ce carnet d'adresses",
+        "custom_color": "Couleur personnalisée ({{hex}})",
+        "customize_color": "Couleur personnalisée",
+        "hex_color": "Code couleur",
+        "close": "Fermer"
     },
     "name": {
         "nickName": "Surnom",
@@ -265,14 +272,14 @@
     },
     "share": {
         "standard_message": "Ajouter une note au message standard",
-        "viewer": "Visualisateur",
+        "viewer": "Lecteur (peut voir)",
         "write": "Ecrire",
         "add": "Ajouter",
-        "admin": "Admin",
+        "admin": "Gestionnaire (peut voir, modifier, ajouter, supprimer et partager)",
         "administer": "Administrer",
         "allowed_actions": "Actions autorisées",
         "insert": "Insérer",
-        "manager": "Manager",
+        "manager": "Éditeur (peut voir, éditer, ajouter et supprimer)",
         "none": "Aucun",
         "options": {
             "share_calendar_with": {
@@ -324,7 +331,8 @@
         "email_copied_to_clipboard": "Email copié dans le presse papier.",
         "import_contacts_success_one": "{{number}} contact importé et ajouté au carnet d'adresses sélectionné",
         "import_contacts_success_many": "{{number}} contacts importés et ajoutés au carnet d'adresses sélectionné",
-        "import_contacts_success_other": "{{number}} contacts importés et ajoutés au carnet d'adresses sélectionné"
+        "import_contacts_success_other": "{{number}} contacts importés et ajoutés au carnet d'adresses sélectionné",
+        "hex_color_copied": "Code couleur copié"
     },
     "title": {
         "advanced_filters": "Filtres avancés"
@@ -341,7 +349,8 @@
         },
         "folder_sharing_status_one": "Partagé avec 1 personne",
         "folder_sharing_status_many": "Partagé avec {{count}} personnes",
-        "folder_sharing_status_other": "Partagé avec {{count}} personnes"
+        "folder_sharing_status_other": "Partagé avec {{count}} personnes",
+        "copy_hex_color": "Copier le code couleur"
     },
     "job": {
         "company": "Entreprise",
@@ -352,7 +361,7 @@
         "snackbar": {
             "settings_saved": "Modifications enregistrées correctement"
         },
-        "require_field": "Compléter au moins un des champs * requis",
+        "require_field": "Remplissez les champs obligatoires pour enregistrer",
         "delete_tag_message2": "Une fois supprimée, elle sera supprimée de l'ensemble des éléments associés.",
         "delete_tag_message1": "Êtes-vous sûr de vouloir supprimer l'étiquette \"{{name}}\" ?",
         "new_contact": "Ce contact sera créé dans le dossier 'Contacts'"
