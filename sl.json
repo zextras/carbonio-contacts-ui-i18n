@@ -111,7 +111,14 @@
         "select_all_addresses_other": "Izberi vseh {{count}} naslovov",
         "find_share": "Najdi skupne rabe",
         "find_shares": "NAJDI SKUPNE RABE",
-        "invalid_query": "Posebni znaki, kot so :, \", -, ! itd., so pri iskanju prezrti. To lahko povzroči nepričakovane rezultate za:"
+        "invalid_query": "Posebni znaki, kot so :, \", -, ! itd., so pri iskanju prezrti. To lahko povzroči nepričakovane rezultate za:",
+        "choose_address_book_color_caption": "Izberite barvo za lažje prepoznavanje tega imenika",
+        "choose_representative_name": "Izberite opisno ime",
+        "custom_color": "Barva po meri ({{hex}})",
+        "customize_color": "Prilagodi barvo",
+        "hex_color": "Hex koda barve",
+        "choose": "Izberite",
+        "close": "Zapri"
     },
     "folder": {
         "modal": {
@@ -235,10 +242,10 @@
         "contact_folder": "Imenik",
         "filter_user": "Najdi uporabnike",
         "find_contact_shares": "Najdi delitve stikov",
-        "admin": "Administrator",
+        "admin": "Skrbnik (lahko pregleduje, ureja, dodaja, briše in deli)",
         "find_shares": "Najdi skupne rabe",
         "insert": "Vstavi",
-        "manager": "Upravitelj",
+        "manager": "Upravitelj (lahko pregleduje, ureja, dodaja in briše)",
         "none": "Brez",
         "owner": "Lastnik",
         "read": "Branje",
@@ -253,7 +260,7 @@
         "shared_item": "Deljeni element",
         "shared_items": "Deljeni imeniki uporabnika {{value}}",
         "standard_message": "Dodaj opombo k standardnemu sporočilu",
-        "viewer": "Ogledovalec",
+        "viewer": "Bralec (lahko pregleduje)",
         "workflow": "Potek dela",
         "write": "Pisanje",
         "link_name": "{{shareName}} od {{ownerName}}",
@@ -264,7 +271,7 @@
         "delete_tag_message2": "Ko bo izbrisan, bo odstranjen iz vseh elementov, na katere je bila dodeljen.",
         "delete_tag_message1": "Ali ste prepričani, da želite izbrisati oznako \"{{name}}\"?",
         "new_contact": "Ta stik bo ustvarjen v mapi \"Stiki\"",
-        "require_field": "Izpolnite vsaj eno obvezno * polje",
+        "require_field": "Za shranjevanje izpolnite obvezna polja",
         "snackbar": {
             "settings_saved": "Spremembe uspešno shranjene"
         }
@@ -291,7 +298,8 @@
         "import_contacts_success_one": "{{number}} stik uvožen in dodan v izbrani imenik",
         "import_contacts_success_two": "{{number}} stika uvožena in dodana v izbrani imenik",
         "import_contacts_success_few": "{{number}} stikov uvoženih in dodanih v izbrani imenik",
-        "import_contacts_success_other": "{{number}} stikov uvoženih in dodanih v izbrani imenik"
+        "import_contacts_success_other": "{{number}} stikov uvoženih in dodanih v izbrani imenik",
+        "hex_color_copied": "Hex koda barve je bila kopirana"
     },
     "modal": {
         "initializeError": {
@@ -333,7 +341,8 @@
         "folder_sharing_status_one": "Deljeno z {{count}} osebo",
         "folder_sharing_status_two": "Deljeno z {{count}} osebama",
         "folder_sharing_status_few": "Deljeno s {{count}} osebami",
-        "folder_sharing_status_other": "Deljeno s {{count}} osebami"
+        "folder_sharing_status_other": "Deljeno s {{count}} osebami",
+        "copy_hex_color": "Kopiraj hex kodo barve"
     },
     "board": {
         "editContactGroup": {
@@ -362,8 +371,9 @@
                         "invalid_address_other": "Neveljavni naslovi",
                         "invalid_already_present_addresses": "Neveljavni in že prisotni naslovi"
                     },
-                    "placeholder": "Vnesite naslov, kliknite ‘+’ za dodajanje v skupino",
-                    "title": "Seznam naslovov"
+                    "placeholder": "Vnesite naslov",
+                    "title": "Seznam naslovov",
+                    "placeholder2": "Vnesite naslov"
                 },
                 "name_input": {
                     "error": {
